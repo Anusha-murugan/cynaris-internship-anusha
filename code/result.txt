@@ -1,0 +1,17 @@
+
+NumPy Fundamentals Results
+
+Mean:
+hours_studied       3.0
+practice_score     50.0
+exam_score         55.0
+
+Standard Deviation:
+hours_studied      1.4142
+practice_score    21.2132
+exam_score        21.2132
+
+Correlation:
+hours_studied       1.0
+practice_score     1.0
+exam_score         1.0
